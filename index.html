@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klesis — Inicio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estiloscss/estilos.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <a class="logo" href="#"><img src="assets/Images/KLESIS.png" alt="Klesis" style="height:80px; width:auto;"></a>
+
+            <div class="header-actions">
+                <button class="dash-toggle" id="dashToggle" aria-expanded="false" aria-controls="dashPanel">
+                    <span class="dash-dot"></span>
+                    Dashboard
+                </button>
+                <a class="btn ghost" href="#courses">Explorar</a>
+                <a class="btn primary" href="iniciar.html">Iniciar</a>
+            </div>
+        </div>
+
+        <!-- Dashboard panel (overlay debajo del header) -->
+        <div id="dashPanel" class="dash-panel" aria-hidden="true">
+            <div class="container">
+                <div class="dash-inner">
+                    <div class="dash-header">
+                        <h3>Panel rápido</h3>
+                        <button class="dash-close" id="dashClose" aria-label="Cerrar panel">✕</button>
+                    </div>
+
+                    <div class="dash-grid">
+                        <a class="dash-card" href="#carreras">
+                            <div class="dash-emoji">🎓</div>
+                            <div>
+                                <strong>Explorar carreras</strong>
+                                <div class="dash-small">Rutas, materias y salidas</div>
+                            </div>
+                        </a>
+
+                        <a class="dash-card" href="#tests">
+                            <div class="dash-emoji">📝</div>
+                            <div>
+                                <strong>Buscar test</strong>
+                                <div class="dash-small">Tests vocacionales y rápidos</div>
+                            </div>
+                        </a>
+
+                        <a class="dash-card" href="iniciar.html">
+                            <div class="dash-emoji">🚀</div>
+                            <div>
+                                <strong>Iniciar</strong>
+                                <div class="dash-small">Accede o crea tu cuenta</div>
+                            </div>
+                        </a>
+
+                        <a class="dash-card" href="#mentoria">
+                            <div class="dash-emoji">🤝</div>
+                            <div>
+                                <strong>Mentoría</strong>
+                                <div class="dash-small">Conecta con mentores</div>
+                            </div>
+                        </a>
+
+                        <a class="dash-card" href="#proyectos">
+                            <div class="dash-emoji">🧩</div>
+                            <div>
+                                <strong>Proyectos</strong>
+                                <div class="dash-small">Prácticos y por etapas</div>
+                            </div>
+                        </a>
+
+                        <a class="dash-card" href="#foro">
+                            <div class="dash-emoji">💬</div>
+                            <div>
+                                <strong>Foro</strong>
+                                <div class="dash-small">Preguntas y comunidad</div>
+                            </div>
+                        </a>
+
+                        <a class="dash-card" href="#eventos">
+                            <div class="dash-emoji">📅</div>
+                            <div>
+                                <strong>Eventos</strong>
+                                <div class="dash-small">Charlas y talleres</div>
+                            </div>
+                        </a>
+
+                        <a class="dash-card highlight" href="#jugar">
+                            <div class="dash-emoji">🎮</div>
+                            <div>
+                                <strong>Jugar / Quiz</strong>
+                                <div class="dash-small">Retos y quizzes estilo Kahoot</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy" data-anim="fade-up">
+                    <h1>Encuentra tu camino profesional</h1>
+                    <p class="lead">Explora cursos, descubre carreras y prepárate para el futuro. Klesis conecta talento con oportunidades en un entorno divertido y accesible para jóvenes y mayores.</p>
+                    <div class="hero-cta">
+                        <a class="btn cta" href="#courses">Explorar cursos</a>
+                        <a class="btn outline" href="#about">Saber más</a>
+                    </div>
+                    <ul class="features">
+                        <li>+200 cursos</li>
+                        <li>Mentoría personalizada</li>
+                        <li>Proyectos reales</li>
+                    </ul>
+                </div>
+                <div class="hero-visual" aria-hidden="true" data-anim="pop">
+                    <!-- Nuevo bloque de bienvenida con título grande a la izquierda y gradient azul-violeta -->
+                    <div class="welcome-block" data-anim="fade-up">
+                        <div class="welcome-text">
+                            <h2 class="welcome-title">Bienvenidos a Klesis</h2>
+                            <p class="welcome-intro">Un lugar para explorar carreras, probar tests rápidos y conectarte con mentores y proyectos — pensado para estudiantes y jóvenes profesionales.</p>
+                        </div>
+
+                        <!-- imagen eliminada: solo se muestra el texto de bienvenida -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard: acciones principales para estudiantes -->
+        <section class="dashboard container" id="dashboard">
+            <h2>Panel de inicio</h2>
+            <p class="muted">Comienza aquí — elige una acción para avanzar en tu orientación.</p>
+
+            <div class="dashboard-actions">
+                <a class="dash-card" href="#carreras">
+                    <div class="dash-icon">🎓</div>
+                    <div>
+                        <h3>Explorar carreras</h3>
+                        <p>Descubre rutas de estudio, materias clave y salidas laborales.</p>
+                    </div>
+                </a>
+
+                <a class="dash-card" href="#tests">
+                    <div class="dash-icon">📝</div>
+                    <div>
+                        <h3>Buscar test</h3>
+                        <p>Encuentra tests vocacionales y de habilidades para conocerte mejor.</p>
+                    </div>
+                </a>
+
+                <a class="dash-card primary-card" href="iniciar.html">
+                    <div class="dash-icon">🚀</div>
+                    <div>
+                        <h3>Iniciar</h3>
+                        <p>Accede o crea una cuenta para guardar resultados y seguir tu progreso.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- ¿Por qué Klesis es bueno para estudiantes? -->
+        <section class="why container" id="about">
+            <h2>¿Por qué Klesis es útil para estudiantes?</h2>
+            <p class="muted">Apoyamos a estudiantes de secundaria y a jóvenes que empiezan una carrera con recursos prácticos y orientación real.</p>
+
+            <div class="why-grid">
+                <div class="why-card">
+                    <h3>Para estudiantes de secundaria</h3>
+                    <p>Klesis ayuda a explorar opciones antes de elegir una orientación o especialidad. Ofrecemos tests rápidos, guías sobre materias, y proyectos que permiten probar intereses sin compromiso.</p>
+                </div>
+                <div class="why-card">
+                    <h3>Para jóvenes que inician una carrera</h3>
+                    <p>Proveemos cursos prácticos, mentoría y ejercicios para construir un portafolio. Además conectamos a estudiantes con prácticas y oportunidades laborales tempranas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cards container" id="courses">
+            <h2>Aprende habilidades reales</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>Desarrollo web</h3>
+                    <p>From cero hasta portfolio. Proyectos prácticos y feedback.</p>
+                    <a class="btn small" href="#">Ver curso</a>
+                </article>
+                <article class="card">
+                    <h3>Diseño UX</h3>
+                    <p>Aprende a diseñar experiencias que la gente ame.</p>
+                    <a class="btn small" href="#">Ver curso</a>
+                </article>
+                <article class="card">
+                    <h3>Data & AI</h3>
+                    <p>Fundamentos, análisis y proyectos con datasets reales.</p>
+                    <a class="btn small" href="#">Ver curso</a>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <strong>Klesis</strong> — Diseñado para estudiantes de todas las edades.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // IntersectionObserver for scroll animations and dashboard toggle behavior
+        (function(){
+            // Animations
+            const observer = new IntersectionObserver((entries)=>{
+                entries.forEach(entry=>{
+                    if(entry.isIntersecting){
+                        const el = entry.target;
+                        const type = el.getAttribute('data-anim');
+                        if(type==='pop'){
+                            el.classList.add('pop','in-view');
+                            el.classList.add('bounce');
+                            setTimeout(()=>el.classList.remove('bounce'),520);
+                        } else {
+                            el.classList.add('anim','in-view');
+                        }
+                        observer.unobserve(el);
+                    }
+                })
+            },{threshold:0.18});
+            document.querySelectorAll('[data-anim]').forEach(el=>observer.observe(el));
+
+            // Dashboard toggle
+            const dashToggle = document.getElementById('dashToggle');
+            const dashPanel = document.getElementById('dashPanel');
+            const dashClose = document.getElementById('dashClose');
+
+            function openDash(){
+                dashPanel.style.display = 'block';
+                dashPanel.setAttribute('aria-hidden','false');
+                dashToggle.setAttribute('aria-expanded','true');
+                // small entrance animation
+                dashPanel.querySelector('.dash-inner').classList.add('anim','in-view');
+            }
+            function closeDash(){
+                dashPanel.style.display = 'none';
+                dashPanel.setAttribute('aria-hidden','true');
+                dashToggle.setAttribute('aria-expanded','false');
+            }
+
+            dashToggle.addEventListener('click', ()=>{
+                const open = dashToggle.getAttribute('aria-expanded') === 'true';
+                if(open) closeDash(); else openDash();
+            });
+            dashClose.addEventListener('click', closeDash);
+
+            // close on outside click
+            document.addEventListener('click', (e)=>{
+                if(!dashPanel.contains(e.target) && !dashToggle.contains(e.target)){
+                    closeDash();
+                }
+            });
+            // close on Escape
+            document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') closeDash(); });
+
+            // hide panel initially
+            dashPanel.style.display = 'none';
+        })();
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROTOTIPO</title>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Registro Joven - Klesis</title>
+    <link rel="stylesheet" href="estiloscss/estilos.css">
+</head>
+<body class="registro-menor">
+    <header class="site-header">
+        <div class="container">
+            <div class="header-row">
+                <a href="index.html" class="logo"><img src="assets/Images/KLESIS.png" alt="Klesis" style="height:120px; width:auto;"></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="age-verify" style="max-width:720px; margin-top:48px;">
+            <div class="register-content" style="background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.04)); border-radius:20px; padding:28px;">
+                <div class="register-welcome" style="text-align:left; color:white;">
+                    <h1 style="font-size:2.2rem; margin:0 0 8px; color:#ffffff;">¡Qué bueno que estés aquí! 🎉</h1>
+                    <p style="margin:0 0 18px; color: rgba(255,255,255,0.95);">Crea una cuenta rápida para explorar juegos, tests y actividades pensadas para tu edad.</p>
+                </div>
+
+                <form class="register-form" action="#" method="post" style="background: rgba(255,255,255,0.06); padding:18px; border-radius:12px;">
+                    <div class="form-group">
+                        <label for="nick" style="color:white; font-weight:700;">Elige un apodo</label>
+                        <input id="nick" name="nick" type="text" placeholder="Tu apodo" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="edad" style="color:white; font-weight:700;">¿Cuántos años tienes?</label>
+                        <select id="edad" name="edad" required>
+                                <option value="">Selecciona</option>
+                                <option>13</option>
+                                <option>14</option>
+                                <option>15</option>
+                                <option>16</option>
+                                <option>17</option>
+                            </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="interes" style="color:white; font-weight:700;">¿Qué te interesa más?</label>
+                        <select id="interes" name="interes">
+                            <option value="">Me interesa...</option>
+                            <option value="juegos">Juegos</option>
+                            <option value="proyectos">Proyectos</option>
+                            <option value="tests">Tests</option>
+                            <option value="mentoria">Mentoría</option>
+                            <option value="otro">Otro</option>
+                        </select>
+
+                        <!-- campo que aparece si el usuario selecciona 'Otro' -->
+                        <input id="interes-otro" name="interes_otro" type="text" placeholder="Escribe tu interés" style="display:none; margin-top:10px;" />
+                    </div>
+
+                    <button type="submit" class="register-submit" style="background: linear-gradient(90deg,#FF7AA2,#6A5BFF);">Crear cuenta rápida</button>
+
+                    <p class="login-link" style="color:rgba(255,255,255,0.9); margin-top:12px;">Al crear una cuenta aceptas nuestras <a href="#" style="color:#fff; font-weight:700;">reglas de uso</a>.</p>
+                </form>
+            </div>
+
+            <div style="margin-top:18px; display:flex; gap:12px;">
+                <div class="feature-card" style="flex:1; background: rgba(255,255,255,0.05); color:white; padding:16px; border-radius:12px;">
+                    <div class="feature-emoji">🎮</div>
+                    <h3 style="margin:6px 0 8px;">Minijuegos</h3>
+                    <p style="margin:0; color:rgba(255,255,255,0.9);">Actividades divertidas para conocerte mejor.</p>
+                </div>
+                <div class="feature-card" style="flex:1; background: rgba(255,255,255,0.05); color:white; padding:16px; border-radius:12px;">
+                    <div class="feature-emoji">🏆</div>
+                    <h3 style="margin:6px 0 8px;">Retos</h3>
+                    <p style="margin:0; color:rgba(255,255,255,0.9);">Consigue insignias y comparte tus logros.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script>
+        // Mostrar campo "Otro" cuando se selecciona la opción correspondiente
+        (function(){
+            const select = document.getElementById('interes');
+            const otro = document.getElementById('interes-otro');
+            if(!select || !otro) return;
+            select.addEventListener('change', function(){
+                if(this.value === 'otro'){
+                    otro.style.display = 'block';
+                    otro.focus();
+                    otro.required = true;
+                } else {
+                    otro.style.display = 'none';
+                    otro.required = false;
+                    otro.value = '';
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
